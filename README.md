@@ -4,6 +4,10 @@ Agents with a name, an owner, a last day and limits. What each one may do, how i
 
 Nobody has to trust a model here. What an agent may not do, it can't do: the limits sit outside it.
 
+![Pave sees that an update of a practice app failed, and a small program starts a closed workspace for the task. From there the task reaches only Pave and the door to its model. Pave opens the pull request, two people read and merge it, and anybody of ours can stop the agent.](docs/drawings/one-task.png)
+
+*Its source is [one-task.drawio](docs/drawings/one-task.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 **No model has worked here yet.** There is no key for one. A stand-in with prepared answers plays the model, so that every limit can be tried without money. It raises no level, and every agent stands at 0.
 
 Since 25 December 2026 `upkeep` does tasks on the real platform with that stand-in, and only in apps that are there for practice (their names begin with `practice-`). Pave wakes it, each task runs in a workspace of its own, a pull request comes out, and two people read it.
@@ -14,7 +18,7 @@ Since 25 December 2026 `upkeep` does tasks on the real platform with that stand-
 |---|---|
 | [upkeep](upkeep) | The first agent: it keeps packages and images current. Its card, what it is told, its tests |
 | [levels.yaml](levels.yaml) | What each level may do, what stays at 0 for ever, and what a step up needs. A program can read it |
-| [limits](limits) | The same as code, for Pave and the approval machine: may this agent take this step now? |
+| [limits](limits) | The same as code, for Pave: may this agent take this step now? The approval machine reads the cards itself, and does not lean on this |
 | [run](run) | Runs one task: three tries, 30 minutes, £2, and then a person gets what is there |
 | [model](model) | Our door to a model, which holds the key and counts the money, and the stand-in behind it |
 | [practice](practice) | A practice Pave with practice repositories, where an agent does its tests |

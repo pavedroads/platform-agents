@@ -69,3 +69,17 @@ The company behind a model SHALL be a partner like any other. The card names it,
 
 - **WHEN** Elin names a company on the card of upkeep, and it is open to payments only
 - **THEN** the check refuses, and names `pave partner request`
+
+### Requirement: The README opens with one task and its two doors
+
+The README SHALL open with a drawing that shows where a task runs, what it can reach, who decides, and how somebody stops it. It SHALL name every program that this repository makes. While a stand-in plays the model, the drawing SHALL say so.
+
+#### Scenario: A sixth program
+
+- **WHEN** a pull request adds a program to `main.ts`, and leaves the drawing as it was
+- **THEN** the test fails, and names the program
+
+#### Scenario: Leila got a pull request of upkeep
+
+- **WHEN** Leila opens the README to see who sent it
+- **THEN** the drawing shows that two people read it, and how to stop the agent
