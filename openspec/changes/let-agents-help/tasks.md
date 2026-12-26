@@ -17,6 +17,7 @@
 - [ ] 2.4 Let an agent pass its last day, and take the lead of another one out of the team. See that both start nothing. Seen against the practice Pave. Open: both on the real platform, which starts tasks since 25 December.
 - [x] 2.5 Pause one agent, then all. Test that one person can do it alone, and that starting again without a second person is refused. Seen on 25 December on the real platform: an engineer stopped `upkeep` alone, another person stopped all of them, and whoever wanted it to go on got "Waiting for: a second person" until somebody else said so too.
 - [x] 2.6 Write the page "Stop an agent". Follow it word for word: it passes when all are stopped within a minute. Seen on 25 December: followed word for word. A task in the middle of its work ended 35 seconds after the command, and with `all` everything stood still at once.
+- [x] 2.7 Draw one task with its two doors, and show it at the top of the README. A test compares the drawing with the programs in `main.ts`. Seen on 26 December: with one more program the test was red, and named it.
 
 ## 3. What an agent is told, and its tests
 
