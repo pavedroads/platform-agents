@@ -10,7 +10,7 @@ Nobody has to trust a model here. What an agent may not do, it can't do: the lim
 
 **No model has worked here yet.** There is no key for one. A stand-in with prepared answers plays the model, so that every limit can be tried without money. It raises no level, and every agent stands at 0.
 
-Since 25 December 2026 `upkeep` does tasks on the real platform with that stand-in, and only in apps that are there for practice (their names begin with `practice-`). Pave wakes it, each task runs in a workspace of its own, a pull request comes out, and two people read it.
+Since 25 December 2026 `upkeep` does tasks on the real platform with that stand-in, and only in apps that are there for practice (their names begin with `practice-`). Pave wakes it, each task runs in a workspace of its own, a pull request comes out, and two people read it. GitHub itself does not wait for those two yet.
 
 ## What you find here
 
