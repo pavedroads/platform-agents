@@ -10,8 +10,8 @@ concurrency: {group: tests, cancel-in-progress: false}
 
 jobs:
   upkeep:
-    # Only Pave starts this, or a person of ours by hand, and only on main.
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.sender.login == 'pavedroads-pave[bot]')
+    # Only Pave starts this, or a person of ours by hand, and only on main. Pave goes by the number of its account, because a name can go to somebody else.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.sender.id == 373334347)
     runs-on: ubuntu-26.04
     timeout-minutes: 15
     permissions: {contents: read}
