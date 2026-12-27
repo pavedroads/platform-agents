@@ -43,13 +43,13 @@ test('Upkeep finds a newer model', () => {
 test('What decides over the limits or over what runs is closed, and so is every repository that nobody has opened', () => {
   for (const [repository, path] of [
     ['platform-deployments', 'apps/refunds/staging.yaml'], ['platform-deployments', 'apps/refunds/production.yaml'], ['company-org', 'teams/checkout.yaml'], ['security-guardrails', 'rules/sec-03.yaml'], ['.github', 'profile/README.md'],
-    ['security-scanning-results', 'x.json'], ['team-checkout', 'home.md'], ['Platform-cli', 'package.json'], ['company-org ', 'accounts.yaml'], ['clusters', 'versions.yaml'], ['', 'x']
+    ['security-scanning-results', 'x.json'], ['team-checkout', 'home.md'], ['Platform-cli', 'package.json'], ['company-org ', 'accounts.yaml'], ['cli', 'package.json'], ['', 'x']
   ] as const) assert.equal(mayChange(repository, [path]).message, `An agent may not change ${repository}. Nothing was taken.`)
   for (const repository of ['company-handbook', 'company-specs', 'platform-images', 'platform-clusters']) assert.equal(mayChange(repository, ['versions.yaml']).ok, true, repository)
 })
 
 test('An app in its repository', () => {
-  // Under the name of today, and under those of before, which `namesOf` knows for what was built then.
+  // Under the name of today, and under those of before, which `namesOf` knows. These names go when nothing in production was signed under them any more.
   for (const repository of ['product-api-practice-letters', ...namesOf('product-api-refunds'), ...namesOf('product-web-merchant-app')]) assert.equal(mayChange(repository, ['versions.yaml']).ok, true, repository)
   for (const repository of ['product-api-agents', 'product-api-guardrails', 'product-api-org', 'product-api-company-org', 'product-api-team-checkout', 'product-api-product-refunds', 'product-page-refunds', 'product-api-', 'Product-api-refunds', `product-api-${namesOf('product-api-refunds')[1]}`, 'product-api-refunds\n', 'product-api-a-name-with-more-letters'])
     assert.equal(mayChange(repository, ['versions.yaml']).message, `An agent may not change ${repository}. Nothing was taken.`)
