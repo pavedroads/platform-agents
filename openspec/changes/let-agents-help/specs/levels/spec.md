@@ -34,7 +34,7 @@ Saying yes, rules, access and partners SHALL stay at 0 for every agent and every
 
 - **WHEN** upkeep hands over a change for `product-api-refunds`, and one for `product-api-guardrails`
 - **THEN** the first one is taken, because refunds is an app
-- **AND** Pave refuses the second one, because no app can be called like a repository of ours
+- **AND** Pave refuses the second one, because no app can be called like something of ours
 
 ### Requirement: At level 3 somebody still looks
 

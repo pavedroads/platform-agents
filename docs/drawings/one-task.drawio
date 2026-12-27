@@ -104,7 +104,7 @@
     </mxCell>
     <mxCell id="place-to-pave" value="&lt;span style=&quot;background-color:#172235;color:#FFFFFF;border-radius:11px;padding:1px 7px&quot;&gt;2&lt;/span&gt;&amp;nbsp;any task?" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.133588;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#F7F9FB;" edge="1" parent="1" source="place" target="pave">
      <mxGeometry relative="1" as="geometry" x="0" y="0">
-      <mxPoint x="0" y="0" as="offset" />
+      <mxPoint x="0" y="-22" as="offset" />
      </mxGeometry>
     </mxCell>
     <mxCell id="place-to-workspace" value="&lt;span style=&quot;background-color:#172235;color:#FFFFFF;border-radius:11px;padding:1px 7px&quot;&gt;3&lt;/span&gt;&amp;nbsp;starts it" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=0.492481;exitY=1;exitDx=0;exitDy=0;entryX=0.492481;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#F7F9FB;" edge="1" parent="1" source="place" target="workspace">

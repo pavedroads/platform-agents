@@ -1,4 +1,4 @@
-// What others import: Pave asks these before every step of an agent, and the approval machine before a merge.
+// What others import: Pave asks these before every step of an agent.
 export { levels, models } from './data.js'
 export { aboutAgent, levelOf, mayStep, passed, whoIsAsked, whyItRests, whyUntested } from './level.js'
 export { mayChange, mayWake, wakes } from './change.js'

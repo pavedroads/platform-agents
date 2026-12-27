@@ -1,4 +1,4 @@
-# How far an agent may go. Pave and the approval machine read this file at every step.
+# How far an agent may go. Pave reads this file at every step.
 # A card gives a level for each kind of work and each team. What a card does not name is at 0.
 
 levels:
