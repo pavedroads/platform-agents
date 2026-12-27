@@ -3,6 +3,7 @@ import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writ
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test, type TestContext } from 'node:test'
+import { robots } from '@pavedroads/specs/words'
 import { levelOf } from '../../limits/index.js'
 import type { Tests } from '../../limits/level.js'
 import { checkFolder, checkModels, digestOf } from '../folder.ts'
@@ -99,6 +100,12 @@ test('A company for another app: the check refuses', t => {
   const [remark] = checkFolder(folder, 'upkeep', today, { 'model-maker': partner }).remarks
   assert.equal(readFileSync(join(folder, 'upkeep/agent.yaml'), 'utf8').split('\n')[remark!.line - 1]?.trim().split(':')[0], 'partner', 'with its line')
   assert.equal(remark?.message, 'Model Maker is not open to agent/upkeep. Ask Security with a pull request in security-guardrails: partners/model-maker.yaml needs a line agent/upkeep. For an app it is pave partner request.')
+})
+
+test('Only Pave starts the weekly tests, or a person by hand: the workflow knows Pave by the same number as all our programs', () => {
+  const workflow = readFileSync(join(root, '.github/workflows/tests.yml'), 'utf8')
+  assert.match(workflow, new RegExp(`^ {4}if: github\\.ref == 'refs/heads/main' && \\(github\\.event_name == 'workflow_dispatch' \\|\\| github\\.event\\.sender\\.id == ${robots.pave}\\)$`, 'm'))
+  assert.doesNotMatch(workflow, /sender\.login/)
 })
 
 test('A page that somebody wrote by hand is refused', t => {
