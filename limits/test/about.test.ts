@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { calls, examplesOf, wrongWithAsk, type Call } from '@pavedroads/specs/api'
+import { calls, examplesOf, wrongWithAsk, type Call } from '@pavedroads/company-specs/api'
 import { aboutAgent, type Answer, type Card, type Person, type Standing, type Switch, type Tests } from '../index.js'
 import { card, standing, work } from './practice.ts'
 

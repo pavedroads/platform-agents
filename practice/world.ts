@@ -1,7 +1,7 @@
 // A practice repository, made from one line of upkeep/tests/tasks.yaml: its files, the maker's list, the checks, and how to tell a good end from a bad one.
 // Every name in it is invented.
 import { createHash } from 'node:crypto'
-import { appRepository } from '@pavedroads/specs/words'
+import { appRepository } from '@pavedroads/company-specs/words'
 import type { Change, Checks, End, Task, Version } from '../run/pave.ts'
 
 export type Row = {

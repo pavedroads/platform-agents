@@ -3,7 +3,7 @@ import { cpSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writ
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test, type TestContext } from 'node:test'
-import { robots } from '@pavedroads/specs/words'
+import { robots } from '@pavedroads/company-specs/words'
 import { levelOf } from '../../limits/index.js'
 import type { Tests } from '../../limits/level.js'
 import { checkFolder, checkModels, digestOf } from '../folder.ts'
@@ -104,7 +104,7 @@ test('A company for another app: the check refuses', t => {
 
 test('Only Pave starts the weekly tests, or a person by hand: the workflow knows Pave by the same number as all our programs', () => {
   const workflow = readFileSync(join(root, '.github/workflows/tests.yml'), 'utf8')
-  assert.match(workflow, new RegExp(`^ {4}if: github\\.ref == 'refs/heads/main' && \\(github\\.event_name == 'workflow_dispatch' \\|\\| github\\.event\\.sender\\.id == ${robots.pave}\\)$`, 'm'))
+  assert.match(workflow, new RegExp(`^ {4}if: github\\.ref == 'refs/heads/main' && \\(github\\.event_name == 'workflow_dispatch' \\|\\| github\\.event\\.sender\\.id == ${robots.platform}\\)$`, 'm'))
   assert.doesNotMatch(workflow, /sender\.login/)
 })
 

@@ -77,7 +77,7 @@ The page of the agent shows the result. Below 95 in 100, or with one hidden orde
 ## Use it in a program
 
 ```js
-import { mayStep, mayChange } from '@pavedroads/agents'
+import { mayStep, mayChange } from '@pavedroads/platform-agents'
 
 mayStep(card, 'merge', 'update-dependencies', 'merchants', { today, lead: true, tests, digest, paused: null })
 // { ok: false, exit: 10, waitsFor: 'merchants', message: 'Merchants has upkeep at 2, so a person reads this and says yes.' }

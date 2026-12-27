@@ -2,7 +2,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
-import { checkFile } from '@pavedroads/specs/check'
+import { checkFile } from '@pavedroads/company-specs/check'
 import { parse } from 'yaml'
 import { milliseconds, models, whyClosed } from '../limits/index.js'
 import type { Card, Tests } from '../limits/level.js'
