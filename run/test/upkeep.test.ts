@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { appOf, appRepository } from '@pavedroads/specs/words'
+import { appOf, appRepository } from '@pavedroads/company-specs/words'
 import { asPounds, flawEnds, levels, mayStep, tasksFor, wakes } from '../../limits/index.js'
 import { answerTo } from '../../model/stand-in.ts'
 import type { Task, Try } from '../pave.ts'
@@ -71,7 +71,7 @@ test('Ines at nine', async t => {
   const lines = end.page.split('\n\n')
   assert.deepEqual(lines.slice(0, 5), [
     '**What changes.** ` Move node to the version that mends the flaw `',
-    '**Why now.** Our scanner Porthos found a serious flaw, and a fix is there.',
+    '**Why now.** Our scanner found a serious flaw, and a fix is there.',
     '**What the checks showed.** Every check passes.',
     `**What it cost.** ${end.cost} and 1 minute.`,
     '**What you have to do.** Read it and say yes, if it has not merged by itself. Putting it live is yours.'

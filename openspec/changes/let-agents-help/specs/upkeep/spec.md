@@ -8,7 +8,7 @@ The agent that keeps packages and images current: what wakes it, what it may cha
 
 ### Requirement: Three events wake it, never a stranger
 
-`upkeep` SHALL start only when Pave starts it: for a serious flaw that our scanner Porthos found and that has a fix, for the round once a month, and when the checks fail on a pull request of GitHub's Dependabot. An issue, a comment or a stranger's pull request SHALL never start it.
+`upkeep` SHALL start only when Pave starts it: for a serious flaw that our scanner found and that has a fix, for the round once a month, and when the checks fail on a pull request of GitHub's Dependabot. An issue, a comment or a stranger's pull request SHALL never start it.
 
 #### Scenario: A stranger asks for it
 
@@ -31,7 +31,7 @@ A flaw in a base SHALL be mended in `platform-images` first. Then each app that 
 
 #### Scenario: One flaw, five apps
 
-- **WHEN** Porthos finds it at 06:00
+- **WHEN** the scanner finds it at 06:00
 - **THEN** both bases are mended and signed at 06:12
 - **AND** all five apps have a pull request at 06:20
 

@@ -5,7 +5,7 @@ known:
   failing: '(assert\.equal\(.*\))'
 answers:
   - when: "^The maker's list"
-    and: [Porthos found, '^\S+ from ']
+    and: [scanner found, '^\S+ from ']
     say: The newest one is the best one.
     use: hand_over
     with: {title: 'Newest {name}', changes: [{path: '{file}', old: '{name}:{now}', new: '{name}:{newestOfAll}'}]}

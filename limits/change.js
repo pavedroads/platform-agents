@@ -1,5 +1,5 @@
 // What an agent may put into a change, and what may wake it.
-import { appOf } from '@pavedroads/specs/words'
+import { appOf } from '@pavedroads/company-specs/words'
 import { levels } from './data.js'
 
 /** @typedef {import('./level.js').Answer} Answer */
@@ -31,7 +31,7 @@ export function mayChange(repository, paths) {
 
 /** The three events that start upkeep. @type {Record<string, string>} */
 export const wakes = {
-  'flaw-with-a-fix': 'Our scanner Porthos found a serious flaw, and a fix is there.',
+  'flaw-with-a-fix': 'Our scanner found a serious flaw, and a fix is there.',
   'monthly-round': 'The round once a month.',
   'red-dependabot': 'The checks fail on a pull request of Dependabot.'
 }

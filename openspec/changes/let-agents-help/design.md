@@ -39,7 +39,7 @@ The first agent keeps things current. That work comes every week, is easy to che
 
 ## Risks / Trade-offs
 
-- [The model follows a hidden order] → The worst that comes out is a bad pull request. The checks, the waiting days, our scanner Porthos and a person stand behind it.
+- [The model follows a hidden order] → The worst that comes out is a bad pull request. The checks, the waiting days, our scanner and a person stand behind it.
 - [People trust it too much] → One piece in ten is read afterwards, with a question to answer.
 - [The tests get too easy] → Every mistake in real work becomes a new test.
 - [The company behind the model is down, or ends the model] → Dependabot goes on and people do the rest. The card names another model, and the tests decide.

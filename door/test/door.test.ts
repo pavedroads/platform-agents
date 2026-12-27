@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict'
 import { connect, type AddressInfo } from 'node:net'
 import { test, type TestContext } from 'node:test'
-import { calls, callFor, wrongWithAsk } from '@pavedroads/specs/api'
-import { standIn } from '@pavedroads/specs/stand-in'
-import { pageOf } from '@pavedroads/specs/words'
+import { calls, callFor, wrongWithAsk } from '@pavedroads/company-specs/api'
+import { standIn } from '@pavedroads/company-specs/stand-in'
+import { pageOf } from '@pavedroads/company-specs/words'
 import { agentDoor } from '../door.ts'
 import { lineOffers, offers, type Offer } from '../tools.ts'
 

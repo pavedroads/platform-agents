@@ -30,7 +30,7 @@ test('The stand-in answers in its four ways, through our door, as the partner th
   const folder = mkdtempSync(join(tmpdir(), 'agents-programs-')), cluster = practiceCluster(), at = (name: string) => join(folder, name)
   t.after(() => rmSync(folder, { recursive: true }))
   // The same file as in security-guardrails/partners: the contracts keep a copy of the whole company.
-  cpSync(fileURLToPath(new URL('.', import.meta.resolve('@pavedroads/specs/company/security-guardrails/partners/model-maker.yaml'))), at('partners'), { recursive: true })
+  cpSync(fileURLToPath(new URL('.', import.meta.resolve('@pavedroads/company-specs/company/security-guardrails/partners/model-maker.yaml'))), at('partners'), { recursive: true })
   writeFileSync(at('keys'), JSON.stringify({ issuer: cluster.issuer, keys: cluster.keys }))
   writeFileSync(at('headers'), 'x-api-key: made-for-this-test\n')
   const said: Record<string, string> = {}
