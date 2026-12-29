@@ -36,7 +36,7 @@
 - [ ] 4.4 Report a serious mistake, as one person alone. See that the agent is at 0 in every team within a minute, and that its card says so soon after. Seen on 25 December: one engineer said it, Pave stopped the agent and wrote the mistake down at once. Open: to see a level fall for real, an agent has to stand above 0 first.
 - [ ] 4.5 Pick one piece in ten at level 3. Test with 1,000 invented runs that about 100 reach a person. The pick is tested, and takes 100 of 1,000. Open: Pave puts them in front of a person.
 - [ ] 4.6 Write the page "Give an agent more, or less". Follow it word for word as Marta, and see that the card shows the new level. The page is written, and up to the pull request it was followed word for word. Open: nobody has merged such a change yet, so no card has shown a new level.
-- [ ] 4.7 Give an agent the repository of an app, under the name of now and one of before, and a name that no app can have. The first two are open, and the third is refused. Seen on 25 December in tests, for `product-api-refunds`, `refunds` and `product-api-guardrails`. Open: a task on the real platform in `product-api-practice-letters`.
+- [ ] 4.7 Give an agent an app, by its own name and by the one of its repository, and a name that no app can have. The first two are open, and the third is refused. Seen on 25 December in tests, for `refunds`, `product-api-refunds` and `product-api-guardrails`. Open: a task on the real platform in `product-api-practice-letters`.
 
 ## 5. Upkeep, with the stand-in
 
